@@ -1,0 +1,11 @@
+{
+  "path": "kazakhstan/national/caselaw",
+  "name": "Kazakhstan: case law",
+  "language": "ru",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "kz/national/caselaw",
+  "coverage": "663 resolutions of the Constitutional Court (formerly Constitutional Council) and normative resolutions of the Supreme Court, one file each, one commit per edition, dated the day adopted or the day an amendment took effect",
+  "record_note": "Court resolutions, not laws. Published by Lexifina for free public access, with the source named. The terms the texts are reused under are in LICENSE."
+}
